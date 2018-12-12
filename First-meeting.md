@@ -1,4 +1,4 @@
-# Homework for next Sunday (2. December) 
+# Homework for next Sunday (16. December) 
 ## Make UI
 ### Lily
 * Make repository
